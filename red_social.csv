@@ -1,0 +1,13 @@
+Nodo,Conexion
+Tú,Ana
+Tú,Beto
+Ana,Tú
+Ana,Carlos
+Ana,Diana
+Beto,Tú
+Beto,Elena
+Carlos,Ana
+Diana,Ana
+Diana,Facundo
+Elena,Beto
+Facundo,Diana
